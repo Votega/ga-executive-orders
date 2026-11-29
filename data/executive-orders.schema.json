@@ -65,6 +65,13 @@
       ],
       "description": "Wayback Machine snapshot of the PDF, if archived."
      },
+     "iaUrl": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "VoteGA's own copy of the PDF on archive.org, if uploaded."
+     },
      "issuedBy": {
       "type": [
        "object",

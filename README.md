@@ -47,6 +47,11 @@ Each file contains a metadata wrapper and an `orders` array:
       "title":    "Declaring a State of Emergency for Tropical Storm Helene",
       "category": "State of Emergency",
       "url":      "https://gov.georgia.gov/document/2024-executive-order/09242401/download",
+      "sha256":   "0ab691b84421ad2e4dfabcd576204a8cf65cda0c9ac0c68bce98bb1ff03c57a2",
+      "bytes":    441771,
+      "fetchedAt": "2026-08-22T20:54:13Z",
+      "archiveUrl": "https://web.archive.org/web/20260609215807/https://gov.georgia.gov/document/2024-executive-order/09242401/download",
+      "iaUrl":    "https://archive.org/download/votega-ga-executive-orders-2024/09.24.24.01.pdf",
       "issuedBy": { "name": "Brian P. Kemp", "execId": "exec:ga-kemp-brian", "basis": "date" }
     }
   ]

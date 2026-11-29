@@ -10,7 +10,7 @@ Machine-readable archive of executive orders issued by the Governor of Georgia, 
 |---|---|---|
 | `data/<year>.json` | JSON | Orders for one year each — one file per year (e.g. `data/2026.json`; current year updated daily, earlier years complete) |
 | `text/<year>.jsonl` | JSONL | Extracted full text of each order's PDF — one line per order, `{"number": "...", "text": "..."}`, joined to the JSON on `number` |
-| `data/executive-orders.csv` | CSV | **Every order, all years, in one file** — one row each, for spreadsheets; the last column, `issuedBy`, is the issuing Governor's name |
+| `data/executive-orders.csv` | CSV | **Every order, all years, in one file** — one row each, for spreadsheets; `issuedBy` is the issuing Governor's name, followed by the `archiveUrl` and `iaUrl` backup links (blank when not yet available) |
 | `data/executive-orders.schema.json` | JSON Schema | Validating / typing a per-year file |
 | [`SUMMARY.md`](SUMMARY.md) | Markdown | **Reading** — counts by year, Governor and category, plus the 10 most recent orders |
 
@@ -66,9 +66,19 @@ Each file contains a metadata wrapper and an `orders` array:
 | `bytes` | integer | Size of the downloaded PDF in bytes |
 | `fetchedAt` | string | UTC timestamp (ISO-8601) when the PDF was downloaded and hashed |
 | `archiveUrl` | string \| null | Wayback Machine snapshot of the PDF; `null` if archiving hasn't succeeded |
+| `iaUrl` | string \| null | VoteGA's own copy of the PDF on the Internet Archive, in the item `votega-ga-executive-orders-<year>` (file `<number>.pdf`); `null` if the upload hasn't succeeded. See below |
 | `issuedBy` | object \| null | The Governor who issued the order: `name`, `execId` (VoteGA's id; `null` before 2019) and `basis` (`date` or `verified`). See below |
 
-The sha256, bytes, fetchedAt, and archiveUrl fields are added by an enrichment pass and are present once an order has been processed; archiveUrl may be null.
+The sha256, bytes, fetchedAt, archiveUrl, and iaUrl fields are added by an enrichment pass and are present once an order has been processed; archiveUrl and iaUrl may be null. iaUrl is being backfilled a slice at a time, so older orders gain it over several days.
+
+### Backup copies
+
+gov.georgia.gov sometimes lists an order whose PDF link returns 404, and a file can move or disappear later. Each order can carry two copies that do not depend on the state's server:
+
+- **`iaUrl`**: the exact bytes VoteGA downloaded, uploaded to an Internet Archive item owned by VoteGA's archive.org account (one item per year, e.g. [`votega-ga-executive-orders-2026`](https://archive.org/details/votega-ga-executive-orders-2026)). A PDF is uploaded only if it matches the order's `sha256`. A newly uploaded file can take a few minutes to become downloadable.
+- **`archiveUrl`**: a Wayback Machine capture of the order's `url`, fetched by the Wayback Machine's own crawler (at VoteGA's request) rather than taken from VoteGA's download.
+
+An order the state lists but never served has neither, and no `sha256`.
 
 `metadata.governor` names every Governor who issued an order in that year, in order of taking office, e.g. `"Brian P. Kemp / Keisha Lance Bottoms"` for 2027.
 
@@ -98,6 +108,7 @@ Windows equivalents: `Get-FileHash order.pdf -Algorithm SHA256` (PowerShell) or 
 - A match confirms your copy is **identical to the copy this archive fetched**. That is tamper/corruption detection: a re-issued or altered PDF served at the same URL will not match.
 - The hash is **self-attested** — it lives in this repo alongside the data, so it certifies "matches VoteGA's recorded copy," not "cryptographically signed by the State of Georgia." It is an integrity anchor, not a proof of provenance.
 - For a stronger check, hash the **`archiveUrl`** copy too — an independent Wayback Machine capture taken near `fetchedAt`. If the live PDF, this archive's `sha256`, and the Wayback snapshot all agree, the document is corroborated across three independent points.
+- The **`iaUrl`** copy is VoteGA's own upload, so it is not independent: it should always match `sha256`, and it is what to use when the live `url` no longer works.
 
 **The hash history is a tamper log.** Because `sha256` is committed to git, a silent change to an already-published order is visible even when its `number` and `title` are unchanged: the next daily run rewrites the hash, and `git log` / `git blame` on that value shows exactly when the underlying PDF changed.
 

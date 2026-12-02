@@ -1,7 +1,7 @@
 # Georgia Executive Orders
 
 _Auto-generated from [votega.org](https://votega.org) — do not edit by hand._  
-_Last updated 2026-12-01T10:15:44.637776+00:00 · 3651 orders across 7 years._
+_Last updated 2026-12-02T03:14:48.273573+00:00 · 3652 orders across 7 years._
 
 > Full data: per-year JSON in [`data/`](data/), or everything in one file — [`data/executive-orders.csv`](data/executive-orders.csv). Extracted order text: per-year JSONL in [`text/`](text/) (one line per order, joinable to the JSON on `number`).
 
@@ -9,7 +9,7 @@ _Last updated 2026-12-01T10:15:44.637776+00:00 · 3651 orders across 7 years._
 
 | Year | Orders |
 |------|--------|
-| 2026 | 461 |
+| 2026 | 462 |
 | 2025 | 438 |
 | 2024 | 571 |
 | 2023 | 525 |
@@ -21,14 +21,14 @@ _Last updated 2026-12-01T10:15:44.637776+00:00 · 3651 orders across 7 years._
 
 | Issued by | Orders |
 |-----------|--------|
-| Brian P. Kemp | 3651 |
+| Brian P. Kemp | 3652 |
 
 ## By category
 
 | Category | Orders |
 |----------|--------|
 | Appointment | 3033 |
-| Authorization | 155 |
+| Authorization | 156 |
 | State of Emergency | 140 |
 | Other | 134 |
 | Flag at Half-Staff | 120 |
@@ -39,6 +39,7 @@ _Last updated 2026-12-01T10:15:44.637776+00:00 · 3651 orders across 7 years._
 
 | Date | Number | Category | Title |
 |------|--------|----------|-------|
+| 2026-12-01 | [12.01.26.01](https://gov.georgia.gov/document/2026-executive-order/12012601/download) | Authorization | Authorizing the demolition and removal of a building from Columbus State University |
 | 2026-11-30 | [11.30.26.01](https://gov.georgia.gov/document/2026-executive-order/11302601/download) | State of Emergency | Extending the State of Emergency for Petroleum Supply Disruptions |
 | 2026-11-25 | [11.25.26.02](https://gov.georgia.gov/document/2026-executive-order/11252602/download) | Appointment | Appointing the Honorable William S. Cain, Jr. as Administrative Law Judge Emeritus |
 | 2026-11-25 | [11.25.26.01](https://gov.georgia.gov/document/2026-executive-order/11252601/download) | Appointment | Appointing the Honorable Melodie Belcher as Administrative Law Judge Emeritus |
@@ -48,5 +49,4 @@ _Last updated 2026-12-01T10:15:44.637776+00:00 · 3651 orders across 7 years._
 | 2026-11-17 | [11.17.26.21](https://gov.georgia.gov/document/2026-executive-order/11172621/download) | Appointment | Reappointing the Honorable Jerry Warshaw as a member of the Georgia Real Estate Commission |
 | 2026-11-17 | [11.17.26.20](https://gov.georgia.gov/document/2026-executive-order/11172620/download) | Appointment | Reappointing the Honorable Stephen Douglas Graves as a member of the Georgia Real Estate Commission |
 | 2026-11-17 | [11.17.26.19](https://gov.georgia.gov/document/2026-executive-order/11172619/download) | Appointment | Appointing the Honorable Meredith R. Evans as a member of the State Board for the Certification of Librarians |
-| 2026-11-17 | [11.17.26.18](https://gov.georgia.gov/document/2026-executive-order/11172618/download) | Appointment | Appointing the Honorable Lenese Michelle Colson as a member of the State Board for the Certification of Librarians |
 

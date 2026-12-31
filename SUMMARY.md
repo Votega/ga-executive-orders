@@ -1,7 +1,7 @@
 # Georgia Executive Orders
 
 _Auto-generated from [votega.org](https://votega.org) — do not edit by hand._  
-_Last updated 2026-12-31T02:00:18.179483+00:00 · 3909 orders across 7 years._
+_Last updated 2026-12-31T16:21:08.101576+00:00 · 3910 orders across 7 years._
 
 > Full data: per-year JSON in [`data/`](data/), or everything in one file — [`data/executive-orders.csv`](data/executive-orders.csv). Extracted order text: per-year JSONL in [`text/`](text/) (one line per order, joinable to the JSON on `number`).
 
@@ -9,7 +9,7 @@ _Last updated 2026-12-31T02:00:18.179483+00:00 · 3909 orders across 7 years._
 
 | Year | Orders |
 |------|--------|
-| 2026 | 719 |
+| 2026 | 720 |
 | 2025 | 438 |
 | 2024 | 571 |
 | 2023 | 525 |
@@ -21,13 +21,13 @@ _Last updated 2026-12-31T02:00:18.179483+00:00 · 3909 orders across 7 years._
 
 | Issued by | Orders |
 |-----------|--------|
-| Brian P. Kemp | 3909 |
+| Brian P. Kemp | 3910 |
 
 ## By category
 
 | Category | Orders |
 |----------|--------|
-| Appointment | 3279 |
+| Appointment | 3280 |
 | Authorization | 161 |
 | State of Emergency | 141 |
 | Other | 137 |
@@ -40,6 +40,7 @@ _Last updated 2026-12-31T02:00:18.179483+00:00 · 3909 orders across 7 years._
 | Date | Number | Category | Title |
 |------|--------|----------|-------|
 | 2026-12-28 | [12.28.26.02](https://gov.georgia.gov/document/2026-executive-order/12282602/download) | Appointment | Appointing the Honorable Suzanne M. Boykin as District Attorney of the Mountain Judicial Circuit |
+| 2026-12-28 | [12.28.26.01](https://gov.georgia.gov/document/2026-executive-order/12282601/download) | Appointment | Appointing the Honorable Jennifer Bagwell as District Attorney of the Northeastern Judicial Circuit |
 | 2026-12-24 | [12.24.26.01](https://gov.georgia.gov/document/2026-executive-order/12242601/download) | State of Emergency | Declaring a State of Emergency for Severe Weather |
 | 2026-12-23 | [12.23.26.16](https://gov.georgia.gov/document/2026-executive-order/12232616/download) | Appointment | Appointing the Honorable Spencer C. Davis as Solicitor General of the State Court of Catoosa County |
 | 2026-12-23 | [12.23.26.15](https://gov.georgia.gov/document/2026-executive-order/12232615/download) | Appointment | Appointing the Honorable Tornear’e M. Wiggins as Judge of the State Court of Douglas County |
@@ -48,5 +49,4 @@ _Last updated 2026-12-31T02:00:18.179483+00:00 · 3909 orders across 7 years._
 | 2026-12-23 | [12.23.26.12](https://gov.georgia.gov/document/2026-executive-order/12232612/download) | Appointment | Appointing the Honorable James F. Taylor, III as Judge of the State Court of Gwinnett County |
 | 2026-12-23 | [12.23.26.11](https://gov.georgia.gov/document/2026-executive-order/12232611/download) | Appointment | Appointing the Honorable Keith A. Farmer as Judge of the State Court of Gwinnett County |
 | 2026-12-23 | [12.23.26.10](https://gov.georgia.gov/document/2026-executive-order/12232610/download) | Appointment | Appointing the Honorable D. Austin Gillis as Judge of the State Court of Cobb County (Division II) |
-| 2026-12-23 | [12.23.26.09](https://gov.georgia.gov/document/2026-executive-order/12232609/download) | Appointment | Appointing the Honorable Mellori E. Lumpkin-Dawson as Judge of the State Court of Cobb County (Division II) |
 
